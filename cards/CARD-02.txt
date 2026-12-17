@@ -1,0 +1,8 @@
+Card ID: CARD-02
+Title: Bus pass and seat booking
+User Stories: US-03, US-04
+Assigned to: Nafaz Mohammad Rahi
+Branch: feature/booking
+Description: Student can purchase or renew a monthly bus pass, select a pickup point and reserve an available bus seat.
+Definition of Done: UI-03 designed, test cases TC-03 and TC-04 specified.
+Status: In Progress
